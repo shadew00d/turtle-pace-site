@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Run-apalooza Privacy Policy</title>
+<title>Turtle Pace Privacy Policy</title>
 <style>
   :root { color-scheme: light dark; --text: #1d1d1f; --muted: #6e6e73; --bg: #fff; --link: #2e7d32; }
   @media (prefers-color-scheme: dark) { :root { --text: #f5f5f7; --muted: #a1a1a6; --bg: #000; --link: #81c784; } }
@@ -20,9 +20,9 @@
 </head>
 <body>
 <main>
-<h1>Run-apalooza Privacy Policy</h1>
-<p>Effective October 15, 2026</p>
-<p>Run-apalooza keeps your runs and health data on your iPhone and Apple Watch. There's no account, and the app has no servers, analytics, ads, or tracking. Your running data only leaves your devices when you use the built-in coach and have allowed it to go to Anthropic (the on-device coach keeps it on your iPhone), when you turn on Jev checks and allow it to go to TypeSafe, or when you share something yourself.</p>
+<h1>Turtle Pace Privacy Policy</h1>
+<p>Effective December 8, 2026</p>
+<p>Turtle Pace keeps your runs and health data on your iPhone and Apple Watch. There's no account, and the app has no servers, analytics, ads, or tracking. Your running data only leaves your devices when you use the built-in coach and have allowed it to go to Anthropic (the on-device coach keeps it on your iPhone), when you turn on Jev checks and allow it to go to TypeSafe, or when you share something yourself.</p>
 <h2>What the app uses</h2>
 <ul>
   <li><strong>Location</strong>, during runs only: to measure distance and pace, draw your route, and look up the weather where you ran.</li>
@@ -42,9 +42,10 @@
   <li>from Apple Health: heart rate, time in heart-rate zones, cadence, and calories</li>
   <li>your effort ratings and run notes</li>
   <li>your coach profile, the coach's notes, your training plan, and your chat messages</li>
+  <li>with check-ins, a 3-day weather forecast for where your last run started (the forecast only, not the place)</li>
 </ul>
 <p>Your route and location aren't sent. Requests go over an encrypted connection with your own API key, and Anthropic handles them under its <a href="https://www.anthropic.com/legal/privacy">privacy policy</a>. You can turn sharing off at any time in Coach → Coach Settings → Share running data with Anthropic. The coach can't answer while it's off.</p>
-<p><strong>Nothing, with the on-device coach.</strong> If you pick the on-device coach instead, it runs Gemma, an AI model made by Google, on your iPhone. Your runs, notes, and chats go to it on your iPhone and aren't sent anywhere. The app downloads the model once from Hugging Face, when you ask it to. Like any download, that request includes your IP address, but none of your data; Hugging Face handles it under its <a href="https://huggingface.co/privacy">privacy policy</a>. Writing a plan with the coach and summarizing your history still use Claude.</p>
+<p><strong>Nothing, with the on-device coach.</strong> If you pick the on-device coach instead, it runs Gemma, an AI model made by Google, on your iPhone. Your runs, notes, and chats go to it on your iPhone and aren't sent anywhere. (Check-ins still get the weather forecast from Apple Weather, as described below.) The app downloads the model once from Hugging Face, when you ask it to. Like any download, that request includes your IP address, but none of your data; Hugging Face handles it under its <a href="https://huggingface.co/privacy">privacy policy</a>. Writing a plan with the coach and summarizing your history still use Claude.</p>
 <p><strong>To TypeSafe, only if you turn on Jev checks and allow it.</strong> Jev is a decision model made by TypeSafe AI. It's off unless you turn it on in Coach → Coach Settings, and the app asks before sending anything. It answers with a pick from a short list, and gets only what each check needs:</p>
 <ul>
   <li>plan check: this week's planned workouts, and the distance, time, pace, and average heart rate of the week's runs</li>
@@ -53,7 +54,7 @@
   <li>injury check: your weekly distance, and recent runs' distance, pace, effort, and notes</li>
 </ul>
 <p>Your route, location, coach profile, and chats aren't sent. Requests go over an encrypted connection with your own TypeSafe API key, and TypeSafe handles them under its <a href="https://typesafe.ai/privacy">privacy policy</a>. Answers are kept on your iPhone so the same numbers aren't sent twice. Turn it off any time in Coach Settings → Share running data with TypeSafe; the checks stop and the saved answers are deleted.</p>
-<p><strong>To Apple.</strong> Runs are saved to Apple Health, which follows your Health settings. To show the weather, the app sends the location where your run started to Apple Weather. Music plays through Apple Music.</p>
+<p><strong>To Apple.</strong> Runs are saved to Apple Health, which follows your Health settings. To show the weather, the app sends the location where your run started to Apple Weather. For a coach check-in, it sends where your last run started to Apple Weather again, to get the next few days' forecast. Music plays through Apple Music.</p>
 <p><strong>When you share something yourself.</strong> If you share a check-in to the Claude app, or share a problem report (which includes your device model and iOS version, and can include your route if you choose), it goes wherever you send it.</p>
 <p>Your health and fitness data is never sold, and never used for advertising, marketing, or data mining.</p>
 <h2>Your choices</h2>
@@ -61,13 +62,13 @@
   <li><strong>Stop sharing with Anthropic:</strong> Coach → Coach Settings → Share running data with Anthropic. This stops anything else being sent. Your Anthropic account and Anthropic's privacy policy cover what it already received.</li>
   <li><strong>Stop sharing with TypeSafe:</strong> Coach → Coach Settings → Share running data with TypeSafe, or turn off Jev checks.</li>
   <li><strong>Remove the on-device coach:</strong> Coach → Coach Settings → On iPhone → Remove Model.</li>
-  <li><strong>Health access:</strong> Settings → Health → Data Access &amp; Devices → Run-apalooza.</li>
+  <li><strong>Health access:</strong> Settings → Health → Data Access &amp; Devices → Turtle Pace.</li>
   <li><strong>Delete your data:</strong> delete runs in History, or chats in Coach → Profile &amp; Notes. Deleting the app removes everything it stored. Workouts it saved to Apple Health stay there until you delete them in the Health app.</li>
 </ul>
 <h2>Changes</h2>
 <p>If this policy changes, the date above changes with it. If the app starts sending Anthropic or TypeSafe anything new, it asks you again first.</p>
 <h2>Contact</h2>
-<p>Questions about privacy, or anything else about the app: <a href="mailto:run-apalooza@proton.me">run-apalooza@proton.me</a>.</p>
+<p>Questions about privacy, or anything else about the app: <a href="mailto:dev@shadewood.co">dev@shadewood.co</a>.</p>
 </main>
 </body>
 </html>
